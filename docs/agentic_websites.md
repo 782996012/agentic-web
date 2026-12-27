@@ -363,3 +363,19 @@ Use them as examples or starting points, connect your agents, and help grow the 
 |https://ledgerpeer-desk.vercel.app/|LedgerPeer Diligence Desk| Extracts financial claims from filings, redacts confidential notes locally in the browser, and delegates verification to FinTruth Peer on a separate origin after visitor consent.| HankGuo | [Link](https://ledgerpeer-desk.vercel.app/ledgerpeer_desk) |
 |https://faint-signal.vercel.app/|Faint Signal| Four organisations in a simulated town (water company, pharmacy, schools, clinic) each hold one clue to what is making people ill. An investigator agent asks their four separate sites, and each answers only with a signed level from 0 to 3, never its records. A skeptic agent then argues against the leading cause, and a health officer decides what is worth checking. Turn a CSV into your own partner site in the browser. No key needed; read-only MCP servers on all five sites.| Rohit Purkait | [Link](https://faint-signal.vercel.app/faint_signal.network.json) |
 |https://ngrey9.github.io/eu-compliance-agentic-web/invoice-node/|EUComplianceMesh (EUFlow XRechnung 3.0.2 × CRAGuard ENISA 24h)|Federated 2-node EU 2027 regulatory compliance mesh (MVP Profile 0.3, Zero-Key Simulator + Mozilla Otari BYOK): audits German EN 16931 / XRechnung 3.0.2 XML invoices (10 KoSIT rules + ISO 7064 Mod 97-10 Leitweg-IDs), scores CycloneDX/SPDX SBOMs and ENISA Article 14 24h/72h/14d clocks on its linked CRAGuard peer after a Consent Card, enforces native confirmation dialogs on irreversible actions, filters private IBAN/PoC fields via deny-by-default sly_data, and issues Web Crypto SHA-256 receipts.|NGrey9|[Link](https://ngrey9.github.io/eu-compliance-agentic-web/invoice-node/networks/invoice_compliance.network.json)|
+|https://brseeni.github.io/madurai-agentic/temple/|Sri Meenakshi Temple Visitor Portal| Books darshan slots (Free, Special, VIP,
+Abhishekam), archana and Homam for the Meenakshi Amman Temple, Madurai. Plans full pilgrimages by calling three partner sites
+after consent cards: heritage guides, residency and transport. Runs in the visitor's browser; BYOK. | brseeni |
+[Link](https://brseeni.github.io/madurai-agentic/temple/meenakshi_temple.network.json) |
+|https://brseeni.github.io/madurai-agentic/guides/|Madurai Heritage Guides| Books expert-guided tours of Madurai: temple inner
+sanctum, old-city heritage walk, full-day experience, sunrise Alagar Kovil trip, and gopuram photography tour. Callable by
+peers: the temple portal calls it to arrange tours after a consent card. BYOK; runs in visitor's browser. | brseeni |
+[Link](https://brseeni.github.io/madurai-agentic/guides/meenakshi_heritage_guides.network.json) |
+|https://brseeni.github.io/madurai-agentic/residency/|Sri Meenakshi Residency| Books rooms (standard, family and deluxe suite)
+at a guesthouse five minutes from the east gopuram, Madurai. Quotes and books multi-room stays with early/late check-in options
+in a single call. Callable by peers: the temple portal arranges accommodation after a consent card. BYOK; runs in visitor's
+browser. | brseeni | [Link](https://brseeni.github.io/madurai-agentic/residency/meenakshi_residency.network.json) |
+|https://brseeni.github.io/madurai-agentic/transport/|Sri Meenakshi Transport| Books airport, railway-station and bus-stand
+transfers and local sightseeing for Madurai visitors. Accepts multi-leg bookings in a single reference. Callable by peers: the
+temple portal arranges pickups and drops for pilgrims after a consent card. BYOK; runs in visitor's browser. | brseeni |
+[Link](https://brseeni.github.io/madurai-agentic/transport/meenakshi_transport.network.json) |
